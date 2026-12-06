@@ -1,3 +1,5 @@
+![Tool-Calling Agent](banner.png)
+
 # tool-calling-agent
 
 **A LangGraph agent whose tools have strict schemas, validated arguments, and retries — the discipline that separates a demo agent from a production one.**
